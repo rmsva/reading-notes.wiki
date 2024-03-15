@@ -1,3 +1,5 @@
+CIDR notation and network segmentation are essential to deployment and management of secure network systems of any scale. These are concepts that, for a systems administration and cybersecurity professional, should always remain in one's mind. CIDR notation is an excellent way to calculate, and estimate, how many IPs are available to a host, and the overall network it belongs to, which can then be applied to the deployment and segmenting of a network using the concepts of Network Segmentation.
+
 # CIDR Block Notation
 1. CIDR (Classless Inter-Domain Routing) notation, is a shortened representation of an IPv4 address and its associated network prefix length. It is widely used in networking to specify IP address ranges and network boundaries, which is what a CIDR block is - a block, or range, of IP addresses.
 2. An IPv4 address is composed of four octets, separated by dots. For example: `127.0.0.1`, each number separated by a dot is considered an octet, also known as an 8-bit decimal number.

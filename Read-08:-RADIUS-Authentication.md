@@ -8,7 +8,10 @@ The last A stands for Accounting. This third and last process is all about loggi
 
 2. In case the ACS server fails to authenticate a user during AAA, the administrator should use the database of the device as backup. If the user cannot be authenticated with that backup solution, then the user will not be able to be authenticated, and won't be able to use the network as intended.
 
-3. A NAS (Network Access Server) plays the role of sending authentication requests to the ACS server and the latter makes a decision if the user can access network resources or not based on the credentials provided. This NAS acts as a barrier between the user to log in to the network and the network contained within, and the ACS server is part of that same network, and is the first point of contact with the network after the NAS.
+3. A NAS (Network Access Server) plays the role of sending authentication requests to the ACS server (which can use different protocols, such as RADIUS or TACACS+) and the latter makes a decision if the user can access network resources or not based on the credentials provided. This NAS acts as a barrier between the user to log in to the network and the network contained within, and the ACS server is part of that same network, and is the first point of contact with the network after the NAS.
+
+![](https://www.pynetlabs.com/wp-content/uploads/2022/11/AAA-.jpg)
+_Source: https://www.pynetlabs.com/what-is-aaa-in-networking/_
 
 # RADIUS Concepts
 

@@ -8,7 +8,7 @@ In layman's terms, a server is a machine (or, more specifically, the software ru
 With this perspective, there is no meaningful difference between servers and regular computers, but if looked at from a bigger scope, and particularly with a commercial lens, then servers are specialized computer machines, configured and designed for greater degrees of scalability, reliability and redundancy than regular computers. For example, ECC memory is commonly used in servers, some servers have two or more power supplies for redundancy, the capacity for more than one CPU per board, a larger capacity for more storage devices, and so on.
 
 ![](https://www.theknowledgeacademy.com/_files/images/Windows_Server_vs_Windows_10_Key_differences.png)
-_Source: [https://www.theknowledgeacademy.com/blog/windows-server-vs-windows-10/](The Knowledge Academy)_
+_Source: https://www.theknowledgeacademy.com/blog/windows-server-vs-windows-10/_
 
 ## 2. How does the way Windows Server receives updates differ from Windows Home and Pro?
 

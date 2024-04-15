@@ -2,20 +2,29 @@ Network and port scanning tools such as Nmap matter in the field of networking a
 
 # What is a port scanner and how does it work?
 
-1. Using the metaphor given during the lecture, in the context of networks, a port is like a docking area in a harbor. A ship captain cannot dock at just about any port, or "docking area". The port needs to be open, and requires that no other ships are docked in the same space. In other words, the SSH ship can dock at port 22 (used primarily for SSH and SFTP) if the port is unused by other ships, and if the port itself is open. If port 22 is being used by the SSH ship, other ships that would like to use that port cannot dock. If port 22 is closed, then not even the SSH ship can dock there.
+## 1. What is a port? Describe it with an analogy that would help a family member understand.
 
-2. A port scanner sends a request to a port that can use a variety of methods depending on the desired outcome and how stealthy you want to be. For example, a simple ping scan test using ICMP protocol is a good preliminary task, or in case of TCP, a half-open handshake (client sends a SYN request and just notes the SYN-ACK response, not sending an ACK response back, thus never completing the 3-way handshake), a complete handshake, a payload with UDP protocol (for example, a DNS request to UDP port 53). There are more advanced and stealthier scanning methods, such as sending a FIN flag through TCP and reading the result from the target (nothing means it's open, RST means it's closed), X-MAS scan, NULL packets, among other techniques.
+Using the metaphor given during the lecture, in the context of networks, a port is like a docking area in a harbor. A ship captain cannot dock at just about any port, or "docking area". The port needs to be open, and requires that no other ships are docked in the same space. In other words, the SSH ship can dock at port 22 (used primarily for SSH and SFTP) if the port is unused by other ships, and if the port itself is open. If port 22 is being used by the SSH ship, other ships that would like to use that port cannot dock. If port 22 is closed, then not even the SSH ship can dock there.
 
-3. When a port scanner sends a request to connect, it will receive one of three responses:
+## 2. What does a port scanner send to a port to check the current status?
+
+A port scanner sends a request to a port that can use a variety of methods depending on the desired outcome and how stealthy you want to be. For example, a simple ping scan test using ICMP protocol is a good preliminary task, or in case of TCP, a half-open handshake (client sends a SYN request and just notes the SYN-ACK response, not sending an ACK response back, thus never completing the 3-way handshake), a complete handshake, a payload with UDP protocol (for example, a DNS request to UDP port 53). There are more advanced and stealthier scanning methods, such as sending a FIN flag through TCP and reading the result from the target (nothing means it's open, RST means it's closed), X-MAS scan, NULL packets, among other techniques.
+
+## 3. When a port scanner sends a request to connect, what are the three possible responses? Describe them.
+
+When a port scanner sends a request to connect, it will receive one of three responses:
 * Open or Accepted: The target system acknowledges the connection and responds back.
 * Closed or Not Listening: The system responds that the port is currently in use and/or unavailable.
 * Filtered, Dropped or Blocked: No response whatsoever.
 
-4. Transmission Control Protocol (TCP) is a connection-oriented protocol that ensures reliable and ordered delivery of data, error checking, retransmissions, and flow control. UDP (User Datagram Protocol) is connectionless, meaning it sends data without establishing a connection. UDP offers minimal overhead and is suitable for applications where speed and efficiency are more important than reliability, such as real-time video streaming or online gaming. Applications that use UDP protocol just send the data without any reliability or sequencing features in place, so packets have less overhead and are not guaranteed to be transmitted in the correct order and can be dropped. If a packet is dropped and lost, it is lost forever. TCP is used for tasks that require reliability and ordered delivery of data, such as file transfers, web browsing, email and remote logins (SSH).
+## 4. What is the difference between TCP and UDP?
+
+Transmission Control Protocol (TCP) is a connection-oriented protocol that ensures reliable and ordered delivery of data, error checking, retransmissions, and flow control. UDP (User Datagram Protocol) is connectionless, meaning it sends data without establishing a connection. UDP offers minimal overhead and is suitable for applications where speed and efficiency are more important than reliability, such as real-time video streaming or online gaming. Applications that use UDP protocol just send the data without any reliability or sequencing features in place, so packets have less overhead and are not guaranteed to be transmitted in the correct order and can be dropped. If a packet is dropped and lost, it is lost forever. TCP is used for tasks that require reliability and ordered delivery of data, such as file transfers, web browsing, email and remote logins (SSH).
 
 # Common Ports
 
-1.
+## 1. List and describe the ports used:
+
 * Telnet (TCP port 23) is a protocol that allows users to remotely access and manage devices or systems over a network. It provides a CLI (command-line interface) to interact with remote devices. Telnet is often used for tasks like remote administration, troubleshooting, and testing network services. This protocols sends everything in plain text so it is insecure and more secure alternatives such as SSH are recommended over it.
 
 * SSH (TCP port 22) is the Secure Shell protocol, used for secure remote logins, file transfer, and command execution. It provides encrypted communication between a client and a server, commonly used by system administrators for remote connections and managing of servers.

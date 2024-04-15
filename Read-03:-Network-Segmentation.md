@@ -41,4 +41,5 @@ A screened subnet, also known as a DMZ (demilitarized zone), is an isolated netw
 Cameras, ID card scanners, locked doors and biometrics are examples of a type of network segmentation known as traditional physical security. These devices should be in their own segmented network zone away from everything else, since physical breach is often more dangerous than a digital breach.
 
 ## Things I want to know more about
+
 I want to learn more about other types of network segmentation and if such concepts should be considered in a home network environment, or if they are only worth considering in corporate/office/data centers.

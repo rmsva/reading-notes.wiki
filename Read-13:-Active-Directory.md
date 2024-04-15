@@ -12,6 +12,7 @@ AD has the following key services:
 * Active Directory Certificate Services ([AD CS](https://www.techtarget.com/searchwindowsserver/definition/Active-Directory)) – for issuing and managing digital security certificates.
 * Active Directory Federation Services ([AD FS](https://www.techtarget.com/searchmobilecomputing/definition/Active-Directory-Federation-Services-AD-Federation-Services)) – for sharing identity and access management information across organizations and enterprises.
 * Active Directory Rights Management Services ([AD RMS](https://www.techtarget.com/searchnetworking/definition/access-control-list-ACL)) – for information rights management (controlling access permissions to documents, workbooks, presentations, etc.)
+
 _Source: https://www.cyberark.com/what-is/active-directory/_
 
 ## 2. What are the differences between a domain, forest, and tree in Active Directory?

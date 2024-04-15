@@ -18,3 +18,7 @@ Group policies are configurations, or rules, to be enforced within the domain. F
 ## 4. In what other ways can you think of that domains could be used beyond what was presented in the reading?
 
 Domain controllers can be used on a greater scale, for example, to connect an international company's regional offices to one another, through domain forests, composed of many trees, with triangles (domains) contained within, that together form a very large network structure that connects the entire company together on a global scale.
+
+## Things I want to know more about
+
+I want to know more about how Domain Controllers can be used at all scales. As I understand it, domains can range from simple office and small company networks, all the way to nationwide, governmental bodies, to a worldwide network that is interconnected with pyramids of domains stacked on top of each other, forming these trees and forests mentioned above. I would like to see some of those grand examples, and see exactly how they all work together without issues.

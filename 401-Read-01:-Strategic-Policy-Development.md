@@ -5,11 +5,11 @@ I would emphasize the advantages of pursuing SOC2 compliance, beginning with the
 
 ## 2. What are the five SOC2 Trust Principles?
 
-*Confidentiality
-*Processing Integrity
-*Availability
-*Privacy
-*Security
+* Confidentiality
+* Processing Integrity
+* Availability
+* Privacy
+* Security
 
 ## 3. How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 

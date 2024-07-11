@@ -7,8 +7,11 @@ The attacker for the known Capital One breach employed three commands to execute
 After which, the attacker was able to acquire a full set of temporary credentials with
 
 `{`
+
 `AccessKeyId: "<access key>",`
+
 `SecretAccessKey: "<secret key>",`
+
 `}`
 
 - `aws s3 ls`: With this command, the attacker listed all the buckets within the AWS S3 (Simple Storage Service) service, seeking to identify any vulnerable or misconfigured buckets that could be exploited. 

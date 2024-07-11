@@ -1,4 +1,4 @@
-## IoCs that GuardDuty can detect
+## 1. IoCs that GuardDuty can detect
 
 Amazon GuardDuty is a powerful tool that acts as a vigilant watchdog, capable of detecting various Indicators of Compromise (IoCs) within your AWS environment. Here are some of the critical threat indicators that GuardDuty can identify: 
 
@@ -14,7 +14,7 @@ Amazon GuardDuty is a powerful tool that acts as a vigilant watchdog, capable of
 
 - **Domain Name Reputation Threats:** GuardDuty assesses domain name reputation and flags any communication with domains known for hosting malware, phishing scams, or other malicious activities, protecting your environment from reputational risks. 
 
-## Data sources for GuardDuty
+## 2. Data sources for GuardDuty
 
 The power of GuardDuty lies in its ability to aggregate and analyze data from multiple sources within your AWS environment: 
 
@@ -24,7 +24,7 @@ The power of GuardDuty lies in its ability to aggregate and analyze data from mu
 
 - **DNS Query Logs:** Analyzing DNS query logs helps GuardDuty identify malicious domains and IP addresses, blocking potential threats and preventing unwanted connections. 
 
-## GuardDuty uses access behavior to spot potential malicious activity
+## 3. GuardDuty uses access behavior to spot potential malicious activity
 
 GuardDuty employs advanced analytics to spot potential malicious activity by scrutinizing access behavior: 
 

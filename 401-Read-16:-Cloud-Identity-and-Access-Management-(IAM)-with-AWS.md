@@ -4,6 +4,13 @@ The attacker for the known Capital One breach employed three commands to execute
 
 - `http://169.254.169.254/iam/security-credentials/*****-WAF-Role`: This command was used to access the instance metadata, specifically targeting the security credentials. It allowed the attacker to gain insights into the WAF (Web Application Firewall) role, potentially exposing sensitive information. 
 
+After which, the attacker was able to acquire a full set of temporary credentials with
+
+`{`
+`AccessKeyId: "<access key>",`
+`SecretAccessKey: "<secret key>",`
+`}`
+
 - `aws s3 ls`: With this command, the attacker listed all the buckets within the AWS S3 (Simple Storage Service) service, seeking to identify any vulnerable or misconfigured buckets that could be exploited. 
 
 - `aws s3 sync s3://somebucket`: This command initiated a synchronization process, copying data from the S3 bucket "somebucket" to a local directory. It indicates that the attacker successfully identified a vulnerable bucket and proceeded to exfiltrate its contents, potentially compromising sensitive data.
